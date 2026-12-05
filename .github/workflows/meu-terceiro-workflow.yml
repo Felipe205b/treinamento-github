@@ -1,0 +1,16 @@
+name: Terceiro Workflow
+
+on:
+  push:
+    branches: [ "develop" ]
+  pull_request:
+    types: [ opened ]
+    branches: [ "develop" ]
+
+jobs:
+  dev:
+    runs-on: ubuntu-latest
+    environment: development
+    steps:
+      - name: Hellow env
+        run: echo Hellow environment ${{ vars.Felipe }}

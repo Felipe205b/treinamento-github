@@ -12,5 +12,5 @@ jobs:
     runs-on: ubuntu-latest
     environment: development
     steps:
-      - name: Hellow env
-        run: echo Hellow environment ${{ secrets.Felipe }}
+      - name: Hello env
+        run: echo Hello environment ${{ secrets.Felipe }}

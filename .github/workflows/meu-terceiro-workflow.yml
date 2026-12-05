@@ -13,4 +13,4 @@ jobs:
     environment: development
     steps:
       - name: Hellow env
-        run: echo Hellow environment ${{ vars.Felipe }}
+        run: echo Hellow environment ${{ secrets.Felipe }}
